@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <title>Tela Listar Pessoas</title>
+</head>
+
+<body>
+    <h1>Listar Pesosas</h1>
+
+    <ul>
+        {{#each pessoas}}
+        <li>
+            <a href="/pessoas/{{id}}">{{nome}}</a>
+        </li>
+        {{/each}}
+    </ul>
+</body>
+
+</html>
